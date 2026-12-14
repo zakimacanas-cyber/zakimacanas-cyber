@@ -10,9 +10,8 @@ My journey in self-learning has led me to develop a passion for cybersecurity an
 
 | Project                                         |          |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://github.com/zakimacanas-cyber/wazuh-soc-home-lab">View</a>|
+| Wazuh SOC Home Lab          | <a href="https://github.com/zakimacanas-cyber/wazuh-soc-home-lab">View</a>|
 | Active Directory & Splunk Threat Detection Lab | <a href="https://github.com/zakimacanas-cyber/Active-Directory-Splunk-Threat-Detection-Lab">View</a> |
-| Network Traffic & Packet Analysis Investigation | In progress.. |
 
 ## 🧰 Tools
 
