@@ -1,10 +1,10 @@
 # 👋 Hello, I'm Zaki Macanas <a href="https://linkedin.com/in/zakimacanas"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a former physical security specialist with a profound interest in technology and a dedication to continuous learning.
+I am a former Physical Security Specialist with a profound interest in technology and a dedication to continuous learning.
 
 ## 🎯 Objective
 
-My journey in self-learning has led me to develop a passion for cybersecurity and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+My journey in Security Operations has led me to develop a passion for cybersecurity and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
 
 ## 🛡️ Portfolio
 
